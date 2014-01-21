@@ -1,2 +1,2 @@
 == Properties ==
-* http://www.blender.org/documentation/blender_python_api_2_69_8/bpy.props.html
+* [http://www.blender.org/documentation/blender_python_api_2_69_8/bpy.props.html Property Definitions]
