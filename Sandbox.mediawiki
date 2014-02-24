@@ -1,0 +1,12 @@
+
+ for area in bpy.context.screen.areas:
+     overrides = {}
+     overrides['area'] = area
+     overrides['window'] = bpy.context.window
+     overrides['region'] = area.regions[1]
+     bpy.ops.screen.screenshot(overrides, filepath="//{0}.png".format(area.type), full=False)
+
+ >>> bpy.data.texts['Text'].current_line_index = 10
+ >>> bpy.data.texts['Text'].lines[10].body = ''
+ >>> bpy.ops.text.delete(overrides, type='PREVIOUS_CHARACTER')
+ {'FINISHED'}
