@@ -1,4 +1,5 @@
 == v3 ==
+Created screenshot module
 <pre>
 Switching to fully guarded memory allocator.
 Blender 2.69 (sub 11)                       
