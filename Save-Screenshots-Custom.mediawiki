@@ -1,7 +1,7 @@
 == v4 ==
 Bugfix for premature computation of certain class attributes. Must be computed during instance initialization.
 
-abaed7aa12d99197fdb14ec0c592b003ac934a71
+https://github.com/satishgoda/iluvblender/commit/abaed7aa12d99197fdb14ec0c592b003ac934a71
 
 Also figured out module loading order: session registered text block module will override the blender initialization module.
 
