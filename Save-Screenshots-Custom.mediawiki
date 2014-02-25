@@ -1,3 +1,116 @@
+== v3 ==
+Switching to fully guarded memory allocator.
+Blender 2.69 (sub 11)                       
+Build: 2014-02-20 06:40:09 Linux:64bit Release
+argv[0] = blender270                          
+argv[1] = --debug                             
+connect failed: No such file or directory     
+read file ./config/startup.blend              
+  Version 269 sub 11 date 1970-01-01 00:00 hash unknown
+
+ordered
+ OBCube
+ OBLamp
+ OBCamera
+read file ./config/userpref.blend
+  Version 269 sub 11 date 1970-01-01 00:00 hash unknown
+Read new prefs: ./config/userpref.blend                
+found bundled python: /home/satishg/bin/blenderinstalldir/blender-2.70-testbuild1-linux-glibc211-x86_64/2.69/python
+read file                                                                                                          
+  Version 262 sub 3 date 1970-01-01 00:00 hash                                                                     
+read file                                                                                                          
+  Version 268 sub 5 date 1970-01-01 00:00 hash                                                                     
+read blend: /muse/satishg/blender/testing/270/screenshots/screenshots_test.blend                                   
+read file /muse/satishg/blender/testing/270/screenshots/screenshots_test.blend                                     
+  Version 269 sub 11 date 1970-01-01 00:00 hash unknown                                                            
+
+ordered
+ OBCube
+ OBLamp
+ OBCamera
+ED_undo_push:    screenshot.py
+ED_undo_push:    screen_screenshot_custom.py
+ED_undo_push:    screenshot.py              
+ED_undo_push:    screen_screenshot_custom.py
+Initializing SCREEN_OT_screenshot_custom    
+Executing SCREEN_OT_screenshot_custom       
+<module 'screenshot' from 'scripts/modules/screenshot.py'>
+Traceback (most recent call last):                        
+  File "/home/satishg/bin/blenderinstalldir/blender-2.70-testbuild1-linux-glibc211-x86_64/2.69/scripts/modules/bpy_types.py", line 652, in draw_ls
+    func(self, context)                                                                                                                           
+  File "/home/satishg/bin/blenderinstalldir/blender-2.70-testbuild1-linux-glibc211-x86_64/2.69/scripts/startup/bl_ui/space_text.py", line 32, in draw
+    text = st.text                                                                                                                                   
+AttributeError: 'SpaceInfo' object has no attribute 'text'                                                                                           
+PyContext 'edit_object' not found                                                                                                                    
+PyContext 'active_object' not found                                                                                                                  
+PyContext 'sculpt_object' not found                                                                                                                  
+PyContext 'vertex_paint_object' not found                                                                                                            
+PyContext 'weight_paint_object' not found                                                                                                            
+PyContext 'image_paint_object' not found                                                                                                             
+PyContext 'sculpt_object' not found                                                                                                                  
+PyContext 'sculpt_object' not found                                                                                                                  
+PyContext 'sculpt_object' not found                                                                                                                  
+PyContext 'sculpt_object' not found                                                                                                                  
+PyContext 'vertex_paint_object' not found                                                                                                            
+PyContext 'weight_paint_object' not found                                                                                                            
+PyContext 'image_paint_object' not found                                                                                                             
+PyContext 'particle_edit_object' not found                                                                                                           
+PyContext 'sculpt_object' not found
+PyContext 'vertex_paint_object' not found
+PyContext 'weight_paint_object' not found
+PyContext 'image_paint_object' not found
+PyContext 'particle_edit_object' not found
+PyContext 'sculpt_object' not found
+PyContext 'vertex_paint_object' not found
+PyContext 'weight_paint_object' not found
+PyContext 'image_paint_object' not found
+PyContext 'particle_edit_object' not found
+PyContext 'sculpt_object' not found
+PyContext 'vertex_paint_object' not found
+PyContext 'weight_paint_object' not found
+PyContext 'image_paint_object' not found
+PyContext 'particle_edit_object' not found
+PyContext 'sculpt_object' not found
+PyContext 'vertex_paint_object' not found
+PyContext 'weight_paint_object' not found
+PyContext 'image_paint_object' not found
+PyContext 'particle_edit_object' not found
+PyContext 'active_object' not found
+PyContext 'active_object' not found
+PyContext 'active_object' not found
+PyContext 'edit_object' not found
+PyContext 'active_object' not found
+PyContext 'edit_object' not found
+PyContext 'active_object' not found
+PyContext 'active_object' not found
+PyContext 'edit_object' not found
+PyContext 'edit_object' not found
+PyContext 'edit_object' not found
+PyContext 'edit_object' not found
+PyContext 'active_object' not found
+PyContext 'object' not found
+PyContext 'object' not found
+PyContext 'active_object' not found
+PyContext 'edit_object' not found
+PyContext 'active_object' not found
+PyContext 'active_object' not found
+PyContext 'edit_object' not found
+PyContext 'active_object' not found
+PyContext 'active_object' not found
+PyContext 'edit_object' not found
+PyContext 'active_object' not found
+PyContext 'active_object' not found
+PyContext 'edit_object' not found
+uiItemR: property not found: SpaceInfo.show_grease_pencil
+python line lookup failed, interpreter inactive
+rna_uiItemR: property not found: SpaceInfo.show_reconstruction
+/home/satishg/bin/blenderinstalldir/blender-2.70-testbuild1-linux-glibc211-x86_64/2.69/scripts/startup/bl_ui/space_view3d.py:2887
+rna_uiItemR: property not found: SpaceInfo.show_background_images
+/home/satishg/bin/blenderinstalldir/blender-2.70-testbuild1-linux-glibc211-x86_64/2.69/scripts/startup/bl_ui/space_view3d.py:3047
+Destructing SCREEN_OT_screenshot_custom
+ED_undo_push: Run Script
+ED_undo_push:    screenshot.py
+ED_undo_push:    screen_screenshot_custom.py
 
 == v2 ==
 <pre>
