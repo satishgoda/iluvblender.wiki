@@ -1,4 +1,5 @@
 == v3 ==
+<pre>
 Switching to fully guarded memory allocator.
 Blender 2.69 (sub 11)                       
 Build: 2014-02-20 06:40:09 Linux:64bit Release
@@ -111,6 +112,7 @@ Destructing SCREEN_OT_screenshot_custom
 ED_undo_push: Run Script
 ED_undo_push:    screenshot.py
 ED_undo_push:    screen_screenshot_custom.py
+</pre>
 
 == v2 ==
 <pre>
