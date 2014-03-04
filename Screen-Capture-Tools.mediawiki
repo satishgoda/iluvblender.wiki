@@ -1,3 +1,18 @@
+ ScreenCapture
+ tasks[]
+ original_context
+ _screen()
+ _area()
+ run(): _call(tasks[i])
+ 
+ ScreenShot
+ _call=screen.screenshot
+ _areas()
+ _screen_areas()
+ 
+ ScreenCast
+ _call=screen.screencast 
+
 == v4 ==
 Bugfix for premature computation of certain class attributes. Must be computed during instance initialization.
 
