@@ -1,3 +1,4 @@
+<pre>
  ScreenCapture
  tasks[]
  original_context
@@ -12,7 +13,7 @@
  
  ScreenCast
  _call=screen.screencast 
-
+</pre>
 == v4 ==
 Bugfix for premature computation of certain class attributes. Must be computed during instance initialization.
 
