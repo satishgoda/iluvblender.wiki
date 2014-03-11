@@ -1,4 +1,6 @@
-At the moment, the following facilities are provided by Blender. The idea of the API is to create an abstraction over the types, operations and the utilities. This abstraction could be used for other tools as well (Houdini, Maya)  as well.
+Add-On's in blender are normal python modules that adhere to the Blender Add-On protocol: Every Add-on module must contain a bl_info dictionary and a register/unregister method.
+
+At the moment, the following facilities are provided by Blender to interact with Add-On's. The idea of the proposed API is to create an Object-Oriented fluid API abstraction over the existing types, operatorss and utility modules. This abstraction should also be usable to deal with similar functionality in other tools like Houdini, Maya  as well.
 
 == Types ==
 * [http://www.blender.org/documentation/blender_python_api_2_69_10/bpy.types.Addon.html Addon]
