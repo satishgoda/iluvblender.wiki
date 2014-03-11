@@ -1,0 +1,68 @@
+At the moment, the following facilities are provided by Blender.
+
+== Types ==
+* [http://www.blender.org/documentation/blender_python_api_2_69_10/bpy.types.Addon.html Addon]
+* [http://www.blender.org/documentation/blender_python_api_2_69_10/bpy.types.AddonPreferences.html AddonPreferences]
+* [http://www.blender.org/documentation/blender_python_api_2_69_10/bpy.types.Addons.html Addons]
+
+== Operations ==
+
+ # Disable an addon
+ bpy.ops.wm.addon_disable(module="")
+
+ # Enable an addon
+ bpy.ops.wm.addon_enable(module="")
+
+ # Display more information on this addon
+ bpy.ops.wm.addon_expand(module="")
+
+ # Install an addon
+ bpy.ops.wm.addon_install(overwrite=True, target='DEFAULT', filepath="", filter_folder=True, filter_python=True, filter_glob="*.py;*.zip")
+
+ # Scan addon directories for new modules
+ bpy.ops.wm.addon_refresh()
+
+ # Delete the addon from the file system
+ bpy.ops.wm.addon_remove(module="")
+
+<pre>
+import bpy
+
+class Debug(object):
+    def __call__(self, message):
+        if bpy.app.debug:
+            print("{0}: {1}".format(__name__, message))
+
+
+class AppAddonModule(object):
+    def __init__(self, data):
+        self._data = data
+
+    @property
+    def name(self):
+        return self._data[0]
+
+    @property
+    def path(self):
+        return self._data[1]
+
+    def enable(self):
+        bpy.ops.wm.addon_enable(module=self.name)
+
+    def disable(self):
+        bpy.ops.wm.addon_disable(module=self.name)
+
+
+class AppAddonModules(object):
+    def __init__(self):
+        location = bpy.utils.user_resource('SCRIPTS', path='addons')
+        self._data = [AppAddonModule(data) for data in bpy.path.module_names(location)]
+
+    def enable(self):
+        for module in self._data:
+            module.enable()
+
+    def disable(self):
+        for module in self._data:
+            module.disable()
+</pre>
