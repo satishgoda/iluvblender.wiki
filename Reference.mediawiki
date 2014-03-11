@@ -1,6 +1,7 @@
 = bpy =
 == Properties ==
 * [http://www.blender.org/documentation/blender_python_api_2_69_8/bpy.props.html Property Definitions]
+* [http://blenderscripting.blogspot.com.au]
 
 = py =
 * http://docs.python.org/3/library/argparse.html
