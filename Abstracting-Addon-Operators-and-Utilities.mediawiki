@@ -1,4 +1,4 @@
-At the moment, the following facilities are provided by Blender.
+At the moment, the following facilities are provided by Blender. The idea of the API is to create an abstraction over the types, operations and the utilities. This abstraction could be used for other tools as well (Houdini, Maya)  as well.
 
 == Types ==
 * [http://www.blender.org/documentation/blender_python_api_2_69_10/bpy.types.Addon.html Addon]
@@ -25,6 +25,12 @@ At the moment, the following facilities are provided by Blender.
  # Delete the addon from the file system
  bpy.ops.wm.addon_remove(module="")
 
+== Utilities ==
+* [https://developer.blender.org/diffusion/B/browse/master/release/scripts/modules/addon_utils.py scripts/modules/addon_utils.py]
+* [https://developer.blender.org/diffusion/B/browse/master/release/scripts/modules/bpy/path.py;df5cbfb6253b10763375e3c86e827a1a34700231$266 bpy.path.module_names]
+
+== API Proposal ==
+Very basic implementation that I used in one of my test apps.
 <pre>
 import bpy
 
