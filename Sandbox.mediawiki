@@ -17,3 +17,33 @@ setenv LD_LIBRARY_PATH $sbin/lib
 setenv PYTHONPATH "${PYTHONPATH}:/home/satishg/lib64/python2.6/site-packages"
 
 echo "Sourcing ${BLENDER_USER_SCRIPTS}"
+
+ Given:
+    Script (Text)
+        Char, Design (callout)
+        Prop
+        Shot count
+        Shot duration (specified in seconds with handles - final)
+        Camera Information
+            Details todo
+    
+    Concept Examples 
+        Sequential Images to convey the story
+         
+ Add some more information
+    job name
+    Char - dimension, name, placement
+    Prop - name, dimension, placement
+    
+ job = Job(metadata)
+ 
+ # Create job folders per shot
+ # Create layout file with proxy objects based on metadata
+ for shot in job.shots:
+     shot.create()
+     
+ master = job.masterLayout() # Create a master layout file by referencing all shot layout files
+ 
+ master.show_3d() 
+ 
+ master.filmout()
