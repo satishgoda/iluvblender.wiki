@@ -10,13 +10,13 @@
  >>> bpy.ops.text.delete(overrides, type='PREVIOUS_CHARACTER')
  {'FINISHED'}
 
-setenv BLENDER_USER_SCRIPTS $sfunc/blender/scripts
-
-setenv LD_LIBRARY_PATH $sbin/lib
-
-setenv PYTHONPATH "${PYTHONPATH}:/home/satishg/lib64/python2.6/site-packages"
-
-echo "Sourcing ${BLENDER_USER_SCRIPTS}"
+ setenv BLENDER_USER_SCRIPTS $sfunc/blender/scripts
+ 
+ setenv LD_LIBRARY_PATH $sbin/lib
+ 
+ setenv PYTHONPATH "${PYTHONPATH}:/home/satishg/lib64/python2.6/site-packages"
+ 
+ echo "Sourcing ${BLENDER_USER_SCRIPTS}"
 
  Given:
     Script (Text)
