@@ -1,4 +1,12 @@
- for area in bpy.context.screen.areas:
+ @property 
+ def kwargs(self): 
+     return {'full': self.full, 'filepath': self.filepath} 
+
+ @property
+ def kwargs(self):
+     return { attr: getattr(self, attr) for attr in ('full', 'filepath') }
+
+for area in bpy.context.screen.areas:
      overrides = {}
      overrides['area'] = area
      overrides['window'] = bpy.context.window
