@@ -1,3 +1,10 @@
+ @persistent
+ def do_render_opengl(dummy):
+     bpy.ops.render.opengl(animation=True, view_context=True)
+     bpy.ops.wm.quit_blender()
+ 
+ bpy.app.handlers.load_post.append(do_render_opengl)
+
  @property 
  def kwargs(self): 
      return {'full': self.full, 'filepath': self.filepath} 
