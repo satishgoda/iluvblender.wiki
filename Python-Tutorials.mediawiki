@@ -1,1 +1,2 @@
+* [http://jakevdp.github.io/blog/2012/12/01/a-primer-on-python-metaclasses/]
 * [https://sites.google.com/site/satishgoda/blender/learningblender25/introduction-to-blender-python-api]
