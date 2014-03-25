@@ -1,4 +1,9 @@
 = bpy =
+
+== General ==
+* [http://www.blender.org/documentation/blender_python_api_2_70_release/contents.html]
+* [http://wiki.blender.org/index.php/Dev:2.5/Py/Scripts/Cookbook]
+
 == Properties ==
 * [http://www.blender.org/documentation/blender_python_api_2_69_8/bpy.props.html Property Definitions]
 * [http://blenderscripting.blogspot.com.au]
