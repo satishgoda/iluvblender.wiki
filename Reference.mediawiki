@@ -7,6 +7,9 @@
 == Properties ==
 * [http://www.blender.org/documentation/blender_python_api_2_69_8/bpy.props.html Property Definitions]
 * [http://blenderscripting.blogspot.com.au]
+* [http://stackoverflow.com/questions/2954331/dynamically-adding-property-in-python]
+* [http://blender.stackexchange.com/questions/1153/is-it-possible-to-add-a-custom-property-on-bpy-types-sequence]
+* [http://wiki.blender.org/index.php/Doc:2.6/Manual/Extensions/Python/Properties]
 
 = py =
 * http://docs.python.org/3/library/argparse.html
